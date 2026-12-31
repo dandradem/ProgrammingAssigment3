@@ -1,6 +1,4 @@
 # ProgrammingAssigment3
-Repository for the Getting and Cleaning Data Course Project
-
 This repository contains an R project that builds a tidy data set from the UCI HAR Dataset.
  
 ## Repository contents
@@ -41,5 +39,4 @@ data/
 ## Reading the result
 ```r
 tidy_data <- read.table("tidy_data.txt", header = TRUE)
-```
 ```
